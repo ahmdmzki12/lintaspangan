@@ -1,0 +1,30 @@
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Rust
+backend/target/
+backend/.sqlx/  # keep once committed; currently regenerated locally
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# Impeccable runtime state (keep committed artifacts: config.json, design.json, surfaces/, critique/ignore.md)
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/critique/
+.impeccable/config.local.json
+.impeccable/reference/
+.impeccable/build/
+
+backend/flow-server-*.log
+
+# Local agent/tooling & OS files
+.opencode/
+*.local
+.DS_Store
+Thumbs.db

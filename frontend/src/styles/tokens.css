@@ -1,0 +1,25 @@
+:root {
+  color-scheme: dark;
+
+  /* Latar & Teks */
+  --bg: #0a0b0e;
+  --text-primary: #f5f5f7;
+  --text-secondary: rgba(245, 245, 247, 0.68);
+  --text-muted: rgba(245, 245, 247, 0.45);
+
+  /* Aksen Tunggal (Status Aktif, Tautan, Fokus) */
+  --accent: #64d2ff;
+
+  /* Warna Semantik / Fungsional */
+  --status-success: #34d399;
+  --status-warning: #fbbf24;
+  --status-error: #fb7185;
+}
+
+html.presenter {
+  font-size: 115%;
+}
+
+html.presenter .custom-cursor {
+  display: none !important;
+}

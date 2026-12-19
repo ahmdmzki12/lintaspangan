@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T14:20:00+07:00",
+  "title": "Design System: UntungSampai",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Manifest Paper", "canonical": "#f3edda", "tonalRamp": ["#332d1a", "#5d512a", "#8a7637", "#bb9d41", "#cbb46a", "#d7c899", "#e5ddc5", "#f6f4ee"] },
+      "paper-deep": { "role": "neutral", "displayName": "Manifest Paper Deep", "canonical": "#e9e0c7", "tonalRamp": ["#312b1b", "#594e2d", "#84713d", "#b2964a", "#c4ae71", "#d2c49e", "#e3dcc7", "#f6f4ef"] },
+      "ink": { "role": "neutral", "displayName": "Ink Brown", "canonical": "#2b2418", "tonalRamp": ["#2d281f", "#524735", "#786749", "#a0875c", "#b6a280", "#c9bca7", "#ded7cc", "#f5f3f0"] },
+      "ink-soft": { "role": "neutral", "displayName": "Ink Soft", "canonical": "#6b604b", "tonalRamp": ["#2b2822", "#4c463b", "#6f6552", "#938469", "#aca08a", "#c3bbad", "#dbd7d0", "#f4f3f1"] },
+      "carbon": { "role": "secondary", "displayName": "Carbon Blue", "canonical": "#20395c", "tonalRamp": ["#1a2432", "#2b3f5c", "#395a88", "#4474b7", "#6d93c9", "#9bb3d5", "#c6d3e4", "#eef2f6"] },
+      "carbon-soft": { "role": "secondary", "displayName": "Carbon Soft", "canonical": "#4a617f", "tonalRamp": ["#20252d", "#364251", "#4b5e76", "#5e7a9d", "#8298b4", "#a8b6c8", "#cdd4dd", "#f0f2f4"] },
+      "stamp": { "role": "primary", "displayName": "Stamp Red", "canonical": "#a8322a", "tonalRamp": ["#351917", "#622925", "#92362f", "#c53f36", "#d46962", "#dc9894", "#e8c5c2", "#f7eeed"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline Tan", "canonical": "#c9bfa8", "tonalRamp": ["#2c2920", "#4f4838", "#74684d", "#9a8962", "#b1a485", "#c6beaa", "#dcd8ce", "#f4f3f0"] },
+      "ok": { "role": "tertiary", "displayName": "Field Green", "canonical": "#3f6b46", "tonalRamp": ["#202d22", "#36503a", "#4b7652", "#5f9d69", "#82b38a", "#a8c8ad", "#cdddd0", "#f0f4f1"] },
+      "warn": { "role": "tertiary", "displayName": "Warning Ochre", "canonical": "#7d5514", "tonalRamp": ["#382b14", "#684c1f", "#9c6f25", "#d49227", "#e0ab56", "#e4c28c", "#ecdbbe", "#f8f4ec"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Wordmark", "purpose": "Product name and top-level panel titles only." },
+      "heading": { "displayName": "Manifest Heading", "purpose": "Panel and section titles." },
+      "body": { "displayName": "Field Prose", "purpose": "Indonesian UI copy, form labels, table city names." },
+      "label": { "displayName": "Mono Label", "purpose": "Uppercase micro-labels, column heads, badges, tab metadata." },
+      "figure": { "displayName": "Mono Figure", "purpose": "Rupiah, kilograms, hours, ages, codes; tabular numerals." }
+    },
+    "shadows": [
+      { "name": "sheet", "value": "0 1px 0 0 rgba(43,36,24,0.18), 0 12px 32px -18px rgba(43,36,24,0.35)", "purpose": "Only the floating map legend, which must stay legible over the chart." }
+    ],
+    "motion": [
+      { "name": "ease-out-quick", "value": "ease-out", "purpose": "120–140ms hover and press transitions on stamp, markers, and badges." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Stamp Action",
+      "kind": "button",
+      "refersTo": "stamp-action",
+      "description": "The approval action; reads as a hand-pressed stamp, not a rounded primary button.",
+      "html": "<button class=\"ds-stamp\">KUNCI PENGIRIMAN</button>",
+      "css": ".ds-stamp { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 16px; letter-spacing: 0.18em; text-transform: uppercase; color: #a8322a; background: transparent; border: 2px solid #a8322a; border-radius: 3px; padding: 7px 18px; transform: rotate(-1.2deg); cursor: pointer; transition: transform 120ms ease-out, background-color 120ms ease-out, color 120ms ease-out; } .ds-stamp:hover { background: #a8322a; color: #f3edda; } .ds-stamp:focus-visible { outline: 2px solid #20395c; outline-offset: 2px; } .ds-stamp:active { transform: rotate(-1.2deg) scale(0.97); }"
+    },
+    {
+      "name": "Source Badge",
+      "kind": "chip",
+      "refersTo": "source-badge",
+      "description": "Provenance badge on every price row: LIVE, CACHE, SNAPSHOT, SINTETIS, or SIMULASI.",
+      "html": "<span class=\"ds-badge\">SIMULASI</span>",
+      "css": ".ds-badge { display: inline-block; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7d5514; background: transparent; border: 1px solid currentColor; border-radius: 2px; padding: 1px 5px; white-space: nowrap; }"
+    },
+    {
+      "name": "Manifest Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Paper-fill input or select with a mono uppercase label above.",
+      "html": "<label class=\"ds-field\"><span>VOLUME (KG)</span><input value=\"2000\" /></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 4px; font-family: 'Public Sans', system-ui, sans-serif; } .ds-field span { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #6b604b; } .ds-field input { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-variant-numeric: tabular-nums; color: #2b2418; background: #f3edda; border: 1px solid #c9bfa8; border-radius: 2px; padding: 6px 8px; } .ds-field input:focus-visible { outline: 2px solid #20395c; outline-offset: 2px; }"
+    },
+    {
+      "name": "Manifest Table Row",
+      "kind": "custom",
+      "refersTo": "source-badge",
+      "description": "Ruled price row: city with mono code, right-aligned mono rupiah, age, and source badge.",
+      "html": "<div class=\"ds-row\"><div class=\"ds-city\">Makassar <span>MKS</span></div><div class=\"ds-price\">Rp 69.238</div><div class=\"ds-age\">16 mnt</div><span class=\"ds-badge\">SIMULASI</span></div>",
+      "css": ".ds-row { display: grid; grid-template-columns: 1fr 80px 56px 74px; align-items: center; gap: 8px; border-bottom: 1px solid rgba(201,191,168,0.7); padding: 8px 16px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 12px; color: #2b2418; background: #f3edda; } .ds-row:hover { background: #f3edda; } .ds-city span { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; color: #6b604b; margin-left: 4px; } .ds-price { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-variant-numeric: tabular-nums; text-align: right; } .ds-age { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-variant-numeric: tabular-nums; color: #6b604b; }"
+    },
+    {
+      "name": "Map Price Marker",
+      "kind": "custom",
+      "refersTo": "source-badge",
+      "description": "Map dot sized by deviation from the median, with a paper label; click opens source and age.",
+      "html": "<button class=\"ds-marker\"><span class=\"ds-dot\"></span><span class=\"ds-label\">Rp 66.543</span></button>",
+      "css": ".ds-marker { display: flex; flex-direction: column; align-items: center; gap: 3px; background: none; border: 0; padding: 0; cursor: pointer; } .ds-dot { width: 28px; height: 28px; border-radius: 9999px; border: 2px solid #3f6b46; background: rgba(63,107,70,0.13); transition: transform 140ms ease-out; } .ds-marker:hover .ds-dot { transform: scale(1.12); } .ds-label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; line-height: 1.2; color: #2b2418; background: #f3edda; border: 1px solid #c9bfa8; padding: 1px 4px; white-space: nowrap; }"
+    },
+    {
+      "name": "Candidate Row",
+      "kind": "custom",
+      "refersTo": "source-badge",
+      "description": "One of three ranked destinations in the SIMULASI allocation preview, aligned as ruled columns (harga/kg, susut, untung bersih); click to select.",
+      "html": "<button class=\"ds-candidate\"><span class=\"ds-place\"><span class=\"ds-rank\">1</span>Surabaya <span>SUB</span><span class=\"ds-chosen\">dipilih</span></span><span class=\"ds-price\">Rp 66.662</span><span class=\"ds-shrink\">46 kg</span><span class=\"ds-net\">Rp 50,4 jt<span>66% pokok</span></span></button>",
+      "css": ".ds-candidate { display: grid; grid-template-columns: 1fr 64px 44px 80px; align-items: center; gap: 6px; width: 100%; padding: 8px 16px; text-align: left; background: rgba(233,224,199,0.7); border: 0; border-bottom: 1px solid rgba(201,191,168,0.7); cursor: pointer; font-family: 'Public Sans', system-ui, sans-serif; color: #2b2418; } .ds-rank { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; margin-right: 4px; border-radius: 9999px; border: 1px solid #20395c; background: #20395c; color: #f3edda; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; } .ds-place { font-size: 13px; font-weight: 500; } .ds-place span { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #6b604b; margin-left: 4px; } .ds-chosen { text-transform: uppercase; letter-spacing: 0.1em; color: #20395c !important; } .ds-price, .ds-shrink { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; font-variant-numeric: tabular-nums; text-align: right; } .ds-shrink { color: #6b604b; } .ds-net { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-variant-numeric: tabular-nums; text-align: right; } .ds-net span { display: block; font-size: 8px; color: #6b604b; }"
+    },
+    {
+      "name": "Manifest Tabs",
+      "kind": "nav",
+      "refersTo": "source-badge",
+      "description": "Two-tab strip; the active tab carries a 2px ink rule and a deep-paper wash.",
+      "html": "<nav class=\"ds-tabs\"><button class=\"ds-tab ds-tab-on\">Alokasi Kiriman Baru</button><button class=\"ds-tab\">Pantauan Armada &amp; Krisis</button></nav>",
+      "css": ".ds-tabs { display: flex; border-top: 1px solid #c9bfa8; background: #f3edda; } .ds-tab { padding: 8px 16px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 12px; font-weight: 500; color: #6b604b; background: transparent; border: 0; border-bottom: 2px solid transparent; cursor: pointer; } .ds-tab:hover { color: #2b2418; } .ds-tab-on { color: #2b2418; border-bottom-color: #a8322a; background: rgba(233,224,199,0.6); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Manifes Kapal",
+    "overview": "UntungSampai is a ship's manifest you can approve. The screen is paper stock, ruled columns, and typewritten figures; every shipment is a line item that only becomes real when the owner presses the red approval stamp. The interface argues against the default agricultural SaaS dashboard — no pastel cards, no rounded tiles, no soft drop shadows — and instead borrows the credibility of a printed cargo document that has crossed a harbour office.\n\nDensity is the point. The map is a cream chart sheet with hairline coastlines and a two-degree graticule; the right pane is a ruled manifest where prices, ages, and sources sit in tight rows. Public Sans carries the Indonesian prose; IBM Plex Mono carries every reference code, timestamp, and rupiah figure so numbers align vertically and read as entries, not decoration. Carbon blue marks secondary data, while the stamp red is rationed to approval, loss, and critical risk.\n\nThe whole system stays flat. Structure comes from rules — one hairline for table rows, a heavier ink rule for section edges — never from elevation. The only floating element is the map legend, which must stay legible over the chart; the only rotation is the stamp itself, pressed slightly crooked as a human hand would.",
+    "keyCharacteristics": [
+      "Cream paper ground with ink rules and mono figures; no card grid.",
+      "Red stamp reserved for approval and critical loss, never for ordinary emphasis.",
+      "Flat surfaces, square corners, hairline table lines.",
+      "Indonesian field language, uppercase mono labels, tabular numerals.",
+      "Honest data provenance on every price row (LIVE, CACHE, SNAPSHOT, SIMULASI)."
+    ],
+    "rules": [
+      { "name": "The Rationed Stamp Rule", "body": "Red is an event, not a brand color. If stamp red appears, a decision, a loss, or a critical state must be behind it.", "section": "colors" },
+      { "name": "The Honest Source Rule", "body": "Every price carries a visible source badge and age; synthetic data is labeled SIMULASI in warning ochre, never disguised as live market data.", "section": "colors" },
+      { "name": "The Mono-for-Numbers Rule", "body": "Any number a user might compare down a column — rupiah, kilograms, hours, ages, codes — is set in IBM Plex Mono with tabular figures. Prose never carries a figure that a reader needs to align.", "section": "typography" },
+      { "name": "The Uppercase Label Rule", "body": "Micro-labels are mono, uppercase, and tracked; they must never compete with the value beneath them.", "section": "typography" },
+      { "name": "The Flat-By-Default Rule", "body": "Structure comes from 1px hairlines and 2px ink rules, never from raised cards or ambient shadows; only the floating map legend may lift.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do print numbers in IBM Plex Mono with tabular figures and right-align them in tables.",
+      "Do use 1px hairlines for rows and 2px ink rules for structural edges.",
+      "Do keep the stamp action visible in the first viewport at every size.",
+      "Do label every price with its source and age, and label synthetic data SIMULASI.",
+      "Do write UI copy in Indonesian field language (muatan, susut, umur simpan, salvage).",
+      "Do keep the paper ground and ink text as the dominant pair; carbon and stamp are accents."
+    ],
+    "donts": [
+      "Don't introduce rounded cards, soft shadows, gradients, or glassmorphism.",
+      "Don't use stamp red for ordinary buttons, links, or decoration.",
+      "Don't set rupiah, kilograms, hours, or codes in Public Sans.",
+      "Don't hide the primary action below the fold on mobile.",
+      "Don't present synthetic or stale prices without their badge and age.",
+      "Don't crowd the map with more than one label per marker; declutter by alternating sides and simplifying on small screens."
+    ]
+  }
+}

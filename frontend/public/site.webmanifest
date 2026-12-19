@@ -1,0 +1,15 @@
+{
+  "name": "Lintas Pangan — Kendali Muatan",
+  "short_name": "Lintas Pangan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0b0e",
+  "theme_color": "#0a0b0e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

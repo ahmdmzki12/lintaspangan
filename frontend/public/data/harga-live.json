@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "provider": "BAPANAS+PIHPS",
+  "generated_at": "2026-12-11T02:05:53.988Z",
+  "period_date": "2026-12-11",
+  "level": "Konsumen Bapanas / Pasar Tradisional PIHPS",
+  "sources": [
+    {
+      "id": "bapanas",
+      "label": "Bapanas Panel Harga Pangan",
+      "url": "https://panelharga.badanpangan.go.id",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "pihps",
+      "label": "PIHPS Bank Indonesia",
+      "url": "https://www.bi.go.id/hargapangan",
+      "status": "unavailable",
+      "note": "com_8: HTTP 503; com_11: HTTP 503; com_16: fetch failed"
+    }
+  ],
+  "hubs": {
+    "JKT": {
+      "city": "Jakarta",
+      "province": "DKI Jakarta"
+    },
+    "SUB": {
+      "city": "Surabaya",
+      "province": "Jawa Timur"
+    },
+    "SMG": {
+      "city": "Semarang",
+      "province": "Jawa Tengah"
+    },
+    "DPS": {
+      "city": "Denpasar",
+      "province": "Bali"
+    },
+    "MKS": {
+      "city": "Makassar",
+      "province": "Sulawesi Selatan"
+    },
+    "BTG": {
+      "city": "Bitung",
+      "province": "Sulawesi Utara"
+    },
+    "BDJ": {
+      "city": "Banjarmasin",
+      "province": "Kalimantan Selatan"
+    },
+    "BPN": {
+      "city": "Balikpapan",
+      "province": "Kalimantan Timur"
+    },
+    "MDN": {
+      "city": "Medan",
+      "province": "Sumatera Utara"
+    },
+    "AMQ": {
+      "city": "Ambon",
+      "province": "Maluku"
+    },
+    "PTK": {
+      "city": "Pontianak",
+      "province": "Kalimantan Barat"
+    }
+  },
+  "commodities": {
+    "1": {
+      "app_name": "Cabai rawit merah",
+      "coverage": 11,
+      "total_hubs": 11,
+      "match": {
+        "bapanas": {
+          "id": 33,
+          "name": "Cabai Rawit Merah"
+        },
+        "pihps": {
+          "id": "com_16",
+          "name": "Cabai Rawit Merah"
+        },
+        "proxy": false
+      },
+      "note": null,
+      "prices": {
+        "JKT": {
+          "price_per_kg": "90333.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "SUB": {
+          "price_per_kg": "67769.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "SMG": {
+          "price_per_kg": "72037.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "DPS": {
+          "price_per_kg": "69500.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "MKS": {
+          "price_per_kg": "92404.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "BTG": {
+          "price_per_kg": "143333.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "BDJ": {
+          "price_per_kg": "118667.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "BPN": {
+          "price_per_kg": "101000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "MDN": {
+          "price_per_kg": "66714.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "AMQ": {
+          "price_per_kg": "138182.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        },
+        "PTK": {
+          "price_per_kg": "84444.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Cabai Rawit Merah",
+          "proxy": false
+        }
+      },
+      "alternates": {}
+    },
+    "2": {
+      "app_name": "Bawang merah",
+      "coverage": 11,
+      "total_hubs": 11,
+      "match": {
+        "bapanas": {
+          "id": 30,
+          "name": "Bawang Merah"
+        },
+        "pihps": {
+          "id": "com_11",
+          "name": "Bawang Merah Ukuran Sedang"
+        },
+        "proxy": false
+      },
+      "note": null,
+      "prices": {
+        "JKT": {
+          "price_per_kg": "42667.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "SUB": {
+          "price_per_kg": "31641.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "SMG": {
+          "price_per_kg": "33357.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "DPS": {
+          "price_per_kg": "27600.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "MKS": {
+          "price_per_kg": "34389.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "BTG": {
+          "price_per_kg": "41000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "BDJ": {
+          "price_per_kg": "34391.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "BPN": {
+          "price_per_kg": "40667.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "MDN": {
+          "price_per_kg": "33625.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "AMQ": {
+          "price_per_kg": "46467.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        },
+        "PTK": {
+          "price_per_kg": "45333.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Bawang Merah",
+          "proxy": false
+        }
+      },
+      "alternates": {}
+    },
+    "3": {
+      "app_name": "Sayur dataran tinggi",
+      "coverage": 0,
+      "total_hubs": 11,
+      "match": null,
+      "note": "Tidak ada padanan publik; UI memakai harga acuan sintetis.",
+      "prices": {},
+      "alternates": {}
+    },
+    "4": {
+      "app_name": "Ikan cakalang",
+      "coverage": 11,
+      "total_hubs": 11,
+      "match": {
+        "bapanas": {
+          "id": 105,
+          "name": "Ikan Tongkol"
+        },
+        "pihps": null,
+        "proxy": true
+      },
+      "note": "Proksi Bapanas: Ikan Tongkol (satu keluarga dengan cakalang).",
+      "prices": {
+        "JKT": {
+          "price_per_kg": "49000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "SUB": {
+          "price_per_kg": "38829.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "SMG": {
+          "price_per_kg": "37000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "DPS": {
+          "price_per_kg": "30000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "MKS": {
+          "price_per_kg": "39848.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "BTG": {
+          "price_per_kg": "35833.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "BDJ": {
+          "price_per_kg": "32857.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "BPN": {
+          "price_per_kg": "32167.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "MDN": {
+          "price_per_kg": "42333.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "AMQ": {
+          "price_per_kg": "22778.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        },
+        "PTK": {
+          "price_per_kg": "41467.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Ikan Tongkol",
+          "proxy": true
+        }
+      },
+      "alternates": {}
+    },
+    "5": {
+      "app_name": "Tuna segar",
+      "coverage": 0,
+      "total_hubs": 11,
+      "match": null,
+      "note": "Bapanas/PIHPS tidak mempublikasikan tuna segar; UI memakai acuan sintetis.",
+      "prices": {},
+      "alternates": {}
+    },
+    "6": {
+      "app_name": "Udang vaname",
+      "coverage": 0,
+      "total_hubs": 11,
+      "match": null,
+      "note": "Bapanas/PIHPS tidak mempublikasikan udang vaname; UI memakai acuan sintetis.",
+      "prices": {},
+      "alternates": {}
+    },
+    "7": {
+      "app_name": "Daging sapi segar",
+      "coverage": 11,
+      "total_hubs": 11,
+      "match": {
+        "bapanas": {
+          "id": 34,
+          "name": "Daging Sapi Murni"
+        },
+        "pihps": {
+          "id": "com_8",
+          "name": "Daging Sapi Kualitas 1"
+        },
+        "proxy": false
+      },
+      "note": null,
+      "prices": {
+        "JKT": {
+          "price_per_kg": "144000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "SUB": {
+          "price_per_kg": "138304.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "SMG": {
+          "price_per_kg": "146719.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "DPS": {
+          "price_per_kg": "124375.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "MKS": {
+          "price_per_kg": "134677.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "BTG": {
+          "price_per_kg": "155556.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "BDJ": {
+          "price_per_kg": "160000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "BPN": {
+          "price_per_kg": "165385.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "MDN": {
+          "price_per_kg": "143000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "AMQ": {
+          "price_per_kg": "135000.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        },
+        "PTK": {
+          "price_per_kg": "164091.00",
+          "source": "SNAPSHOT",
+          "provider": "BAPANAS",
+          "provider_commodity": "Daging Sapi Murni",
+          "proxy": false
+        }
+      },
+      "alternates": {}
+    },
+    "8": {
+      "app_name": "Susu segar",
+      "coverage": 0,
+      "total_hubs": 11,
+      "match": null,
+      "note": "Bapanas/PIHPS tidak mempublikasikan susu segar; UI memakai acuan sintetis.",
+      "prices": {},
+      "alternates": {}
+    }
+  }
+}

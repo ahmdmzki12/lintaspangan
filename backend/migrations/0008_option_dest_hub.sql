@@ -1,0 +1,2 @@
+ALTER TABLE options
+  ADD COLUMN IF NOT EXISTS dest_hub_id SMALLINT REFERENCES hubs(id);
