@@ -23,22 +23,21 @@ pub async fn readyz(
         })?;
 
     let redis_ok = match &state.redis {
-        Some(redis) => match tokio::time::timeout(
-            std::time::Duration::from_secs(2),
-            redis.ping::<String>(),
-        )
-        .await
-        {
-            Ok(Ok(_)) => true,
-            Ok(Err(error)) => {
-                tracing::warn!(%error, "redis readiness failed");
-                false
+        Some(redis) => {
+            match tokio::time::timeout(std::time::Duration::from_secs(2), redis.ping::<String>())
+                .await
+            {
+                Ok(Ok(_)) => true,
+                Ok(Err(error)) => {
+                    tracing::warn!(%error, "redis readiness failed");
+                    false
+                }
+                Err(_) => {
+                    tracing::warn!("redis readiness timed out");
+                    false
+                }
             }
-            Err(_) => {
-                tracing::warn!("redis readiness timed out");
-                false
-            }
-        },
+        }
         None => false,
     };
 

@@ -331,11 +331,10 @@ pub async fn refresh_snapshots(db: &PgPool, date: NaiveDate) -> anyhow::Result<R
     }
     let (pihps_date, pihps_by_code) =
         crate::providers::price::pihps::fetch_many(date, needed_pihps_codes).await;
-    let pihps_prov_map: HashMap<&'static str, i64> =
-        crate::providers::price::pihps::HUB_PROVINCES
-            .iter()
-            .copied()
-            .collect();
+    let pihps_prov_map: HashMap<&'static str, i64> = crate::providers::price::pihps::HUB_PROVINCES
+        .iter()
+        .copied()
+        .collect();
     let mut pihps_rows = 0usize;
     if let Some(p_date) = pihps_date {
         for (app_id, pihps_code, proxy) in crate::providers::price::pihps::COMMODITIES {

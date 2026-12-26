@@ -335,10 +335,14 @@ export default function Landing() {
         {/* 5-COLUMN METRIC BENTO STRIP (Matched to clean reference layout) */}
         <BentoBand>
           <BentoGrid className="grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
-            {METRIC_STRIP.map((item) => (
+            {METRIC_STRIP.map((item, idx) => (
               <BentoCell
                 key={item.value}
-                className="flex flex-col justify-center px-6 py-7 sm:py-9"
+                className={`flex flex-col justify-center px-6 py-7 sm:py-9 ${
+                  idx === METRIC_STRIP.length - 1
+                    ? "col-span-2 sm:col-span-2 lg:col-span-1"
+                    : ""
+                }`}
               >
                 <div className="text-xl font-semibold tracking-tight text-white sm:text-2xl">
                   {item.value}
