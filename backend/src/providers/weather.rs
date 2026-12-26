@@ -102,7 +102,13 @@ fn current_hour_index(body: &serde_json::Value) -> usize {
 }
 
 async fn fetch_json(client: &reqwest::Client, url: String) -> anyhow::Result<serde_json::Value> {
-    Ok(client.get(url).send().await?.error_for_status()?.json().await?)
+    Ok(client
+        .get(url)
+        .send()
+        .await?
+        .error_for_status()?
+        .json()
+        .await?)
 }
 
 async fn open_meteo(lat: f64, lon: f64) -> anyhow::Result<Weather> {

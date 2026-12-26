@@ -179,31 +179,31 @@ pub fn router(state: Arc<AppState>) -> Router {
     };
 
     app.layer(middleware::from_fn_with_state(
-            std::sync::Arc::new(ratelimit::RateLimiter::new(std::time::Duration::from_secs(
-                60,
-            ))),
-            ratelimit::enforce,
-        ))
-        .layer(middleware::from_fn_with_state(state.clone(), api_latency))
-        .layer(TraceLayer::new_for_http())
-        .layer(
-            CorsLayer::new()
-                .allow_origin(
-                    std::env::var("CORS_ALLOWED_ORIGINS")
-                        .unwrap_or_else(|_| "http://localhost:5173".to_string())
-                        .split(',')
-                        .filter_map(|origin| HeaderValue::from_str(origin.trim()).ok())
-                        .collect::<Vec<_>>(),
-                )
-                .allow_methods([Method::GET, Method::POST, Method::OPTIONS])
-                .allow_headers([
-                    header::CONTENT_TYPE,
-                    header::AUTHORIZATION,
-                    HeaderName::from_static("last-event-id"),
-                    HeaderName::from_static("x-approval-token"),
-                ]),
-        )
-        .with_state(state)
+        std::sync::Arc::new(ratelimit::RateLimiter::new(std::time::Duration::from_secs(
+            60,
+        ))),
+        ratelimit::enforce,
+    ))
+    .layer(middleware::from_fn_with_state(state.clone(), api_latency))
+    .layer(TraceLayer::new_for_http())
+    .layer(
+        CorsLayer::new()
+            .allow_origin(
+                std::env::var("CORS_ALLOWED_ORIGINS")
+                    .unwrap_or_else(|_| "http://localhost:5173".to_string())
+                    .split(',')
+                    .filter_map(|origin| HeaderValue::from_str(origin.trim()).ok())
+                    .collect::<Vec<_>>(),
+            )
+            .allow_methods([Method::GET, Method::POST, Method::OPTIONS])
+            .allow_headers([
+                header::CONTENT_TYPE,
+                header::AUTHORIZATION,
+                HeaderName::from_static("last-event-id"),
+                HeaderName::from_static("x-approval-token"),
+            ]),
+    )
+    .with_state(state)
 }
 
 #[cfg(test)]

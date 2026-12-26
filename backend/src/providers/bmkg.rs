@@ -216,7 +216,10 @@ async fn cached<T: Serialize + for<'de> Deserialize<'de>>(
                 let mut guard = mem_cache().lock().unwrap_or_else(|e| e.into_inner());
                 guard.insert(
                     key.to_string(),
-                    (Instant::now() + Duration::from_secs(ttl_s.max(1) as u64), raw),
+                    (
+                        Instant::now() + Duration::from_secs(ttl_s.max(1) as u64),
+                        raw,
+                    ),
                 );
                 return Ok(parsed);
             }
@@ -229,7 +232,10 @@ async fn cached<T: Serialize + for<'de> Deserialize<'de>>(
             let mut guard = mem_cache().lock().unwrap_or_else(|e| e.into_inner());
             guard.insert(
                 key.to_string(),
-                (Instant::now() + Duration::from_secs(ttl_s.max(1) as u64), raw.clone()),
+                (
+                    Instant::now() + Duration::from_secs(ttl_s.max(1) as u64),
+                    raw.clone(),
+                ),
             );
         }
         if let Some(redis) = state.redis.as_deref() {
